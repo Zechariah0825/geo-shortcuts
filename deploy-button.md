@@ -1,8 +1,36 @@
-# 🚀 一键部署到 Vercel
+# 🚀 部署到 Vercel
 
-点击下面的按钮一键部署 GeoPort 快捷指令项目到 Vercel：
+## 方法一：直接从当前仓库部署（推荐）
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fyour-username%2Fgeoport-shortcuts&project-name=geoport-shortcuts&repository-name=geoport-shortcuts&env=NODE_ENV&envDescription=Node.js%20environment&envLink=https%3A%2F%2Fvercel.com%2Fdocs%2Fconcepts%2Fprojects%2Fenvironment-variables)
+1. **登录 Vercel**
+   - 访问 [vercel.com](https://vercel.com)
+   - 使用 GitHub 账号登录
+
+2. **导入项目**
+   - 点击 "New Project"
+   - 选择你的 GitHub 仓库
+   - 选择当前项目仓库
+
+3. **配置部署**
+   - 项目名称：`geoport-shortcuts`
+   - Framework Preset: `Other`
+   - Root Directory: `./` (保持默认)
+   - Build Command: 留空或 `echo "Build completed"`
+   - Output Directory: 留空
+   - Install Command: `npm install`
+
+## 方法二：使用 Vercel CLI
+
+```bash
+# 安装 Vercel CLI
+npm install -g vercel
+
+# 在项目根目录执行
+vercel
+
+# 生产环境部署
+vercel --prod
+```
 
 ## 部署后配置
 

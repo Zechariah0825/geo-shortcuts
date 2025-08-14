@@ -2,7 +2,23 @@
 
 ## 🚀 一键部署到 Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fyour-username%2Fgeoport-shortcuts&project-name=geoport-shortcuts&repository-name=geoport-shortcuts)
+## 🚀 部署到 Vercel
+
+### 方法一：从 GitHub 仓库直接部署（推荐）
+
+1. 登录 [Vercel](https://vercel.com) 并连接你的 GitHub 账号
+2. 点击 "New Project"
+3. 选择你的 GitHub 仓库
+4. 配置项目设置（见下方配置说明）
+5. 点击 "Deploy"
+
+### 方法二：使用 Vercel CLI
+
+```bash
+npm install -g vercel
+vercel login
+vercel --prod
+```
 
 ## 📋 部署前准备
 
